@@ -5,12 +5,12 @@ export const DATA = {
   name: "Harsh Sharma",
   initials: "HS",
   url: "https://sharmaji.cv",
-  location: "Kanpur Nagar",
+  location: "Gurugram, India",
   // locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
-    "Software engineer building full-stack web products, mobile apps, and AI-powered automation.",
+    "Software Developer,Transforming ideas into smart, scalable solutions — across web, mobile, and intelligent systems using AI/ML and Agentic AI.",
   summary:
-    "I'm an AI software engineer at Vaatun Technologies, where I build multi-tenant insurance products and use AI agents to automate claims and quoting workflows. My projects include Jobodaya, a bilingual hiring platform with an Android app, and StudySurf, which turns educational videos into personalized learning materials.",
+    "I’m an AI Software Engineer focused on building intelligent, scalable software systems. From backend architecture and APIs to web and mobile applications, I create AI-powered products designed for real-world impact. I specialize in leveraging AI/ML, LLMs, and Agentic AI to enhance user experiences and streamline workflows. My work spans multiple domains, including web development, mobile applications, and cloud-based solutions, all aimed at delivering innovative and efficient software products.",
   avatarUrl: "/me.png",
   skills: [
     "JavaScript",
