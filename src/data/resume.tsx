@@ -4,41 +4,64 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 export const DATA = {
   name: "Harsh Sharma",
   initials: "HS",
-  url: "https://sharmaji.me",
+  url: "https://sharmaji.cv",
   location: "Kanpur Nagar",
   // locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
-    "Software Developer,Transforming ideas into smart, scalable solutions — across web, mobile, and intelligent systems using AI/ML and Agentic AI.",
+    "Software engineer building full-stack web products, mobile apps, and AI-powered automation.",
   summary:
-    "I’m an AI Software Engineer focused on building intelligent, scalable software systems. From backend architecture and APIs to web and mobile applications, I create AI-powered products designed for real-world impact. I’m particularly interested in AI agents and autonomous systems that can reason, automate tasks, and enhance human productivity.",
+    "I'm an AI software engineer at Vaatun Technologies, where I build multi-tenant insurance products and use AI agents to automate claims and quoting workflows. My projects include Jobodaya, a bilingual hiring platform with an Android app, and StudySurf, which turns educational videos into personalized learning materials.",
   avatarUrl: "/me.png",
   skills: [
-    "React js",
-    "Next.js",
-    "Javascript",
-    "Typescript",
+    "JavaScript",
+    "TypeScript",
     "Python",
-    "FAST API",
-    "Node.js",
-    "Express js",
-    "MongoDB",
     "SQL",
-    "Postgres Sql",
-    "Docker",
     "C++",
+    "React.js",
+    "Next.js",
+    "React Native",
+    "Expo",
+    "Tailwind CSS",
     "GSAP",
     "Framer Motion",
-    "Tailwind CSS",
-    "React Native(with EXPO)",
+    "Node.js",
+    "Express.js",
+    "NestJS",
+    "FastAPI",
+    "REST APIs",
+    "tRPC",
+    "Firebase",
+    "Supabase",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Prisma ORM",
+    "Redis",
+    "BullMQ",
+    "Domain-Driven Design",
+    "Hexagonal Architecture",
+    "Docker",
     "AWS",
-    "Google Cloud",
+    "Azure",
+    "Google Cloud Platform",
+    "DigitalOcean",
     "Git",
+    "GitHub",
+    "GitHub Actions",
     "CI/CD",
-    "Agnetic AI",
-    "Langchain",
-    "LLM",
+    "Postman",
+    "Unit Testing",
+    "End-to-End Testing",
+    "Jest",
+    "JUnit",
+    "pytest",
     "AI/ML",
-
+    "Generative AI",
+    "LLMs",
+    "LangChain",
+    "AI Agents",
+    "RAG",
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -81,6 +104,30 @@ export const DATA = {
 
   work: [
     {
+      company: "Vaatun Technologies Private Limited",
+      href: "https://www.vaatun.com/",
+      badges: [],
+      location: "Gurugram, India",
+      title: "Software Engineer",
+      logoUrl: "https://vaatunwebsiteassets.blob.core.windows.net/vaatun-production/content-media/63965605c2642088d0b480229258a85cd4e15be59d978475868e7f3446606a5f.svg",
+      start: "Apr 2026",
+      end: "Present",
+      description:
+        "Architected a multi-tenant ONDC health insurance platform using React, TypeScript, and Node.js with domain-driven design and hexagonal architecture. Configuration-driven onboarding cut tenant go-live time from two weeks to one day. Built LLM-powered claim summaries and quote comparisons with domain events, BullMQ, and Redis, reducing manual processing by 60%. Improved reliability across three products through audit logs, role-based access control, and Redis Cluster fixes, and shipped over 100 production changes with zero downtime. Built an AI browser automation agent with human review as a fallback, reducing motor insurance quote turnaround by 70%.",
+    },
+    {
+      company: "Mittal Alliance Industries Private Limited",
+      href: "https://mittalalliance.com/",
+      badges: [],
+      location: "Remote, India",
+      title: "Backend Developer Intern",
+      logoUrl: "/mittal-alliance.png",
+      start: "Nov 2025",
+      end: "Dec 2025",
+      description:
+        "Built real-time Firebase Firestore pipelines to keep the UI in sync with backend changes. Improved application performance by 60% through Cloudinary media compression and optimized delivery. Refactored backend logic and added indexes to reduce database query latency.",
+    },
+    {
       company: "Google Developer Groups, KNIT Sultanpur",
       href: "https://gdg.community.dev/gdg-on-campus-kamla-nehru-institute-of-technology-sultanpur-india/",
       badges: [],
@@ -89,24 +136,11 @@ export const DATA = {
       logoUrl: "/gdg-knit.png",
       start: "Aug 2025",
       end: "Present",
-      description:
-        " ",
-    },
-    {
-      company: "Mittal Alliance",
-      href: "https://mittalalliance.com/",
-      badges: [],
-      location: "REMOTE",
-      title: "Backend Developer Intern",
-      logoUrl: "/mittal-alliance.png",
-      start: "Nov 2025",
-      end: "Dec 2025",
-      description:
-        " ",
+      description: "Led the Google Developer Groups on Campus chapter at KNIT Sultanpur.",
     },
     {
       company: "The PROEDUCATOR",
-      href: "https://www.hal-india.co.in/",
+      href: "",
       badges: [],
       location: "REMOTE",
       title: "SDE Intern",
@@ -133,12 +167,11 @@ export const DATA = {
       badges: [],
       href: "https://gssoc.girlscript.tech/",
       location: "Remote",
-      title: "Open Souce Contributor",
+      title: "Open Source Contributor",
       logoUrl: "/gssoc.jpg",
       start: "May 2024",
       end: "Aug 2024",
-      description:
-        "",
+      description: "Contributed to open source through GSSoC and SSOC in 2024.",
     },
     {
       company: "IneuBytes",
@@ -167,12 +200,12 @@ export const DATA = {
   ],
   education: [
     {
-      school: "Kamla Nehru Institute Of Technology Sultanpur",
+      school: "Kamla Nehru Institute of Technology, Sultanpur",
       href: "https://knit.ac.in/en",
       degree: "Bachelor of Technology in Electronics Engineering",
       logoUrl: "/knit.png",
-      start: "2022",
-      end: "2026",
+      start: "Nov 2022",
+      end: "Jul 2026",
     },
     {
       school: "Vidyut Parishad Inter College Panki Power House, Kanpur Nagar",
@@ -185,22 +218,115 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "StudySurf AI",
-      href: "https://github.com/Harsh22428/StudySurf",
-      dates: "Oct 2025-Nov 2025",
+      title: "Newsodaya",
+      href: "https://newsodaya.com/",
+      dates: "Oct 2026",
       active: true,
       description:
-        "An innovative learning application that transforms educational videos into personalized, multi-format learning experiences using advanced AI. StudySurf adapts content to individual learning styles, accessibility needs, and cultural contexts—making education truly inclusive.",
+        "Built a Hindi-first news platform covering local, state, and national stories. The reader site supports district feeds, 60-word news flashes, Hindi search, daily Rashifal, and citizen submissions. The newsroom uses Payload CMS to manage editorial content and moderate submissions.",
       technologies: [
-        "React JS", "FastAPI", "Python", "Google Gemini", "FFmpeg", "Firestore", "ElevenLabs"
-
+        "Next.js",
+        "TypeScript",
+        "Payload CMS",
+        "NestJS",
+        "PostgreSQL",
+        "Expo",
       ],
       links: [
         {
           type: "Website",
-          href: "https://github.com/Harsh22428/StudySurf",
+          href: "https://newsodaya.com/",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/Newsodaya",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/Newsodaya.png",
+      video: "",
+    },
+    {
+      title: "Jobodaya",
+      href: "https://workistoindia.com/",
+      dates: "Mar 2026",
+      active: true,
+      description:
+        "Built an India-focused hiring platform for candidates, employers, and referral partners. The English and Hindi Android app lets candidates browse jobs, apply, and track applications. Employers can post jobs, screen applicants, and schedule interviews through the web portal.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "React Native",
+        "Expo",
+        "Express.js",
+        "Supabase",
+        "PostgreSQL",
+        "Redis",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://workistoindia.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/WorkistoIndia",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/Workistoindia.png",
+      video: "",
+    },
+    {
+      title: "Print Studio",
+      href: "https://github.com/Harsh22428/Print-Studio",
+      dates: "Nov 2026",
+      active: true,
+      description:
+        "Built a web-to-print application with customer quotes, artwork uploads, proof revisions, approvals, and a staff production queue. Customers can reorder past jobs, and staff can generate PDFs, PNGs, and ZIP archives for bulk orders such as personalized race bibs.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "pdf-lib",
+        "Sharp",
+        "Playwright",
+      ],
+      links: [
+         {
+          type: "Website",
+          href: "https://digital-heroes-print-five.vercel.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/Print-Studio",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/print-studio.png",
+      video: "",
+    },
+    {
+      title: "StudySurf AI",
+      href: "https://github.com/Harsh22428/StudySurf",
+      dates: "Oct 2025 - Nov 2025",
+      active: true,
+      description:
+        "Built an AI learning platform that converts educational videos into six formats: analogies, visualizations, quizzes, summaries, code sheets, and real-world examples. Seven Gemini agents run in parallel through FastAPI, resulting in 70% faster conversion and 95% accuracy. Reached 90% test coverage with pytest. The MVP won first place at Hack O’Gravity 2025.",
+      technologies: [
+        "React",
+        "FastAPI",
+        "Python",
+        "Google Gemini",
+        "FFmpeg",
+        "Firestore",
+        "ElevenLabs",
+        "pytest",
+      ],
+      links: [
         {
           type: "Source",
           href: "https://github.com/Harsh22428/StudySurf",
@@ -209,6 +335,87 @@ export const DATA = {
       ],
       image: "",
       video: "https://github.com/user-attachments/assets/ecbf0671-e31e-436f-aac8-2441b8009bb6",
+    },
+    {
+      title: "InsureAgent",
+      href: "https://github.com/Harsh22428/Insurance_Agent",
+      dates: "Apr 2026",
+      active: true,
+      description:
+        "Built an AI document assistant that extracts data from insurance and finance PDFs and spreadsheets, answers natural-language questions, and returns structured insights using Claude and Gemini.",
+      technologies: [
+        "Next.js",
+        "Vercel AI SDK",
+        "FastAPI",
+        "Python",
+        "Claude",
+        "Google Gemini",
+        "SQLite",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/Insurance_Agent",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "CloudKit",
+      href: "https://github.com/Harsh22428/Cloud-kit",
+      dates: "Oct 2025",
+      active: true,
+      description:
+        "Built a deployment platform that builds React apps from GitHub repositories and serves build artifacts from Amazon S3. Redis queues and concurrent workers handle build and release jobs. Added CI/CD with GitHub Actions and AWS CodePipeline, monitoring with CloudWatch, and unit tests with over 85% coverage.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "Redis",
+        "Amazon S3",
+        "GitHub Actions",
+        "AWS CodePipeline",
+        "Amazon CloudWatch",
+        "Jest",
+        "JUnit",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/Cloud-kit",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "SliceHub",
+      href: "https://github.com/Harsh22428/SliceHub",
+      dates: "Aug 2025",
+      active: true,
+      description:
+        "Built a pizza ordering app with menu browsing, a cart, live order status, and push notifications. The admin dashboard lets staff manage the menu, track orders, and send updates.",
+      technologies: [
+        "React Native",
+        "Expo",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Expo Notifications",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/Harsh22428/SliceHub",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
     },
     {
       title: "Disposable",
@@ -243,11 +450,11 @@ export const DATA = {
     },
     {
       title: "TrueFeedback",
-      href: "",
+      href: "https://truefeedback.sharmaji.me/",
       dates: "May 2025 - June 2025",
       active: true,
       description:
-        "TrueFeedback is a platform where users can provide anonymous feedback to individuals or organizations without revealing their identity. Since anonymous feedback is often the most honest, TrueFeedback helps create a space for genuine, constructive, and unfiltered insights.key points to highlight.",
+        "Built an anonymous feedback platform where users can receive messages, manage feedback in a dashboard, and control whether they accept new messages.",
       technologies: [
         "Next.js",
         "Next-Auth",
@@ -265,7 +472,7 @@ export const DATA = {
         },
         {
           type: "Source",
-          href: "https://github.com/Harsh22428/my-app",
+          href: "https://github.com/Harsh22428/TrueFeedback",
           icon: <Icons.github className="size-3" />,
         },
       ],
@@ -304,7 +511,7 @@ export const DATA = {
     },
     {
       title: "ICEVET'24",
-      href: "https://icevet.sharmaji.codes",
+      href: "https://eceweb.vercel.app/",
       dates: "Sep 2024 - Oct 2024",
       active: true,
       description:
@@ -319,7 +526,7 @@ export const DATA = {
       links: [
         {
           type: "Website",
-          href: "https://icevet.sharmaji.codes",
+          href: "https://icevet.sharmaji.cv/",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -330,13 +537,13 @@ export const DATA = {
   hackathons: [
     
     {
-      title: "Hack'O Gravity",
-      dates: "Feb 8th - 9th, 2025",
+      title: "Hack O’Gravity",
+      dates: "Oct 2025",
       location: "KNIT Sultanpur",
       description:
-        " Our team win this hackathon ,Project is Studysurf, It is an innovative learning application that transforms educational videos into personalized, multi-format learning experiences using advanced AI. StudySurf adapts content to individual learning styles, accessibility needs, and cultural contexts—making education truly inclusive.",
+        "Won first place with StudySurf, an AI platform that turns educational videos into six personalized learning formats.",
       image:
-        "/",
+        "/studysurf.png",
       links: [
         {
           title: "Source",
@@ -351,11 +558,11 @@ export const DATA = {
       ],
     },
     {
-      title: "HackTU",
+      title: "HackTU 6.0",
       dates: "Feb 8th - 9th, 2025",
       location: "Thapar Institute of Engineering and Technology , Patiala(Punjab)",
       description:
-        " Our team hackquick developed plateform called Infilend , which acts as a bridge between Loan seeker and government .It also helps government to monitor on Loan Providers and seekers.",
+        "Reached the finals with InfiLend, a platform that connects loan applicants with government programs and helps administrators monitor providers and applicants.",
       image:
         "/hacktu.jpg",
       links: [
@@ -373,10 +580,10 @@ export const DATA = {
     },
     {
       title: "Smart India Hackathon(SIH)",
-      dates: "August 23th - 30th, 2024",
+      dates: "Aug 23–30, 2024",
       location: "KNIT Sultanpur",
       description:
-        " MEDGUARD project, a comprehensive web application for the Smart India Hackathon 2024. The project aims to streamline hospital operations, enhance patient care, and reduce administrative burdens",
+        "Qualified through KNIT Sultanpur's internal round with MEDGUARD, a hospital operations application designed to streamline administrative workflows.",
       image:
         "/sih.png",
       win: "Internal hackathon winner",
